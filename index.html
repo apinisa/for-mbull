@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To You, On Your Special Day 💜</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Quicksand:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+  <div id="confetti" aria-hidden="true"></div>
+  <!-- EDIT: semua teks di bawah bisa diubah -->
+  <main>
+    <!-- SCENE 1: malam misterius -->
+    <section id="s1" class="active">
+      <div class="moon" aria-hidden="true"></div>
+      <div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div>
+      <h1>To You, On Your Special Day 💜</h1>
+      <div class="seq">
+        <p>HARI INI ADA YANG BERULANG TAHUN...</p>
+        <p>Hmm, kira-kira siapa ya?</p>
+        <p>Sepertinya ada seseorang yang harus dapat perhatian lebih hari ini</p>
+        <button data-go="s2">COBA KITA LIHAT 👀</button>
+      </div>
+    </section>
+
+    <!-- SCENE 2: buku harian -->
+    <section id="s2">
+      <div class="book">
+        <div class="page seq">
+          <p>Sebelum lanjut...</p>
+          <p>Aku mau bilang sesuatu dulu</p>
+          <p>Sebenarnya aku sempat mikir mau kasih ucapan seperti apa, karna kemarin kamu request pen aku nyanyiin</p>
+          <p>Tapi daripada cuma kirim chat biasa, atau kirim video, akhirnya aku bikin ini. HAHAHA!</p>
+          <p>Jadi, semoga kamu suka dengan usaha kecilku ini yaa!!!</p>
+        </div>
+        <span class="sticker a">🌸</span><span class="sticker b">✏️</span><span class="sticker c">📎</span>
+      </div>
+      <button data-go="s3" id="btnPage">OKAY, LANJUT 👀</button>
+    </section>
+
+    <!-- SCENE 3: kaset -->
+    <section id="s3">
+      <p class="lead">Katanya hari ulang tahun harus ada lagunya...</p>
+      <h2>Jadi, aku siapkan sesuatu buat kamu!</h2>
+      <div class="cassette" aria-hidden="true">
+        <span class="label">side A: for you 🎵</span>
+        <div class="window"><i class="reel"></i><i class="reel"></i></div>
+      </div>
+      <div class="deck">
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <input type="range" id="progress" min="0" max="100" step="0.1" value="0" aria-label="Posisi lagu">
+        <div class="time"><span id="now">0:00</span><span id="total">0:00</span></div>
+        <button id="btnPlay">▶ PLAY</button> <button id="btnPause">⏸ PAUSE</button>
+      </div>
+      <!-- EDIT: lokasi file lagu -->
+      <audio id="song" src="assets/birthday-song.mp3" preload="metadata"></audio>
+      <div id="after" class="hidden">
+        <h2>GIMANA? BAGUS KAN?</h2>
+        <p id="afterText">Semoga suka yaa, itulah bakat terpendam saya yg sebaiknya dipendam hahahah 💜</p>
+        <button data-go="s4">MASIH ADA LAGI... →</button>
+      </div>
+    </section>
+
+    <!-- SCENE 4: surat -->
+    <section id="s4">
+      <div id="mail">
+        <h2>Sepucuk Surat Cinta Dari Sayah</h2>
+        <div class="envelope" id="envelope" aria-hidden="true">
+          <div class="slip">🌷 for you 🌷</div>
+          <div class="front"></div><div class="flap"></div><div class="seal">💜</div>
+        </div>
+        <button id="btnRead">BACA SURATKU 💌</button>
+      </div>
+      <div id="letter" class="hidden">
+        <!-- EDIT: isi surat -->
+        <article class="paper">
+          <p>Selamat ulang tahunnn! 💜</p>
+
+          <p>Yeayyy, bertambah satu tahun lagi umur kamu! Semoga di umur yang sekarang, semakin banyak hal baik yang datang ke kehidupan kamu.</p>
+
+          <p>Semoga selalu sehat, bahagia, panjang umur, rezekinya makin lancar, pekerjaannya dimudahkan, dan segala urusan yang sedang kamu jalani bisa berjalan dengan baik.</p>
+
+          <p>Semoga apa pun yang sedang kamu usahakan sekarang bisa mendapatkan hasil yang baik. Semoga juga selalu dikelilingi orang-orang baik, dijauhkan dari hal-hal yang bikin pusing, dan pastinya makin banyak alasan buat bahagia.</p>
+
+          <p>Jangan lupa menikmati hidup di tengah kesibukan kerja yaa. Jangan lupa istirahatt</p>
+
+          <p>Oh iya, tetap jadi orang baik dan asik seperti sekarang. Jangan kehilangan sisi menyenangkan dari diri kamu, dan jangan lupa sesekali manjain diri sendiri. Apalagi kalau urusan belanja, kayaknya kamu nggak perlu diingetin deh. HAHAHA.</p>
+
+          <p>Lucu juga ya, awalnya cuma kenal dari Roblox, yang awalnya mungkin sekadar teman mabar, sekarang malah bisa ngobrol dan berbagi cerita tentang kehidupan masing-masing.</p>
+
+          <p>Pokoknya, semoga tahun ini jadi tahun yang menyenangkan buat kamu. Semoga banyak kejutan baik, pengalaman baru, dan pencapaian yang bisa kamu banggakan.</p>
+
+          <p>Enjoy your day, jangan lupa bahagia, dan hari ini wajib jadi princess dulu yaaa! 👑</p>
+
+          <p>Sekali lagi, selamat ulang tahun! 💜</p>
+
+          <p>— Apiww ♡</p>
+        </article>
+        <button data-go="s5">SURPRISE TERAKHIR →</button>
+      </div>
+    </section>
+
+    <!-- SCENE 5: kue -->
+    <section id="s5">
+      <div id="before">
+        <h2>Okeee, sekarang waktunya!</h2>
+        <p>Pejamkan mata, make a wish, dan jangan kasih tahu siapa-siapa yaa!</p>
+      </div>
+      <div class="cake" id="cake" aria-hidden="true">
+        <div class="candles">
+          <div class="candle"><b></b><s></s><s></s><s></s></div>
+          <div class="candle"><b></b><s></s><s></s><s></s></div>
+          <div class="candle"><b></b><s></s><s></s><s></s></div>
+        </div>
+        <div class="tier top"></div><div class="tier bottom"></div><div class="plate"></div>
+      </div>
+      <button id="btnBlow">TIUP LILIN 🕯️</button>
+      <div id="final" class="hidden seq">
+        <h2 class="big">HAPPY BIRTHDAY!</h2>
+        <p>May all your wishes find their way to you.</p>
+        <p>To more laughter, more memories, and more beautiful days ahead.</p>
+        <button id="btnReplay">PLAY THIS LITTLE SURPRISE AGAIN ↻</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
